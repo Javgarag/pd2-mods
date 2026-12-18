@@ -14,4 +14,4 @@ def parse_file(input_file_path, output_file_path):
     with open(output_file_path, 'w', encoding='utf-8') as outfile:
         json.dump(list(sorted(unique_lines)), outfile, indent=4)
 
-parse_file('E:\\PAYDAY 2 Modding Workspace\\4. Sound\\wwise-banks-with-names.txt', 'E:\\PAYDAY 2 Modding Workspace\\4. Sound\\wwise-string-list.json')
+parse_file('D:\\GitHub\\pd2-mods\\resources\\wwise-ids\\wwise-banks-with-names.txt', 'D:\\GitHub\\pd2-mods\\resources\\wwise-ids\\wwise-string-list.json')

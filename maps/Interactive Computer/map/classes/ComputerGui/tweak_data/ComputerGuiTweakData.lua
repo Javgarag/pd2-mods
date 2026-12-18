@@ -147,6 +147,35 @@ local presets = {
             }
         },
         background_color = Color.black
+    },
+    camera_feed = {
+        config = {
+            halign = "grow",
+            valign = "grow",
+            w = 640,
+            h = 360
+        },
+        background_color = Color.black,
+        children = {
+            ComputerVideo:new({
+                config = {
+                    video = "movies/camera_feed",
+                    width = 640,
+                    height = 360,
+                    x = 0,
+                    y = 0,
+                    w = 640,
+                    h = 360
+                },
+                events = {
+                    open = {
+                        type = "callback",
+                        enabled = true,
+                        event = "play_video"
+                    }
+                }
+            })
+        }
     }
 }
 
@@ -165,6 +194,11 @@ tweak_data.computer_gui = {
                 name = "computer_gui_app_keygen",
                 icon = "guis/textures/computergui/backgrounds/application_icon_keygen",
                 window = deep_clone(presets.keygen)
+            },
+            {
+                name = "computer_gui_app_camera_feed",
+                icon = "guis/textures/computergui/backgrounds/application_icon_browser",
+                window = deep_clone(presets.camera_feed)
             },
         }
     }

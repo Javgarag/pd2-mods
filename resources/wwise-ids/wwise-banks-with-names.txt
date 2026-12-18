@@ -419,6 +419,7 @@ weapon_p226r
 weapon_p90
 weapon_p90_x
 weapon_packrat
+weapon_perry
 weapon_pivot
 weapon_pl14
 weapon_pm9
@@ -504,8 +505,8 @@ weapon_zsniper
 zipline
 
 ### LANGUAGE NAMES
-English(US)
 sfx
+English(US)
 
 ### BUS NAMES
 acoustics_indoor_default
@@ -542,26 +543,26 @@ reflections_sniper
 sfx
 stingers
 turret_gunfire
-# 2182193123
-# 1782503638
 # 1148611026
+# 2182193123
+# 1297066785
+# 1782503638
+# 3143935399
 # 2132867720
-# 3803692087
-# 1821261031
+# 838887756
 # 3088451749
-# 845787994
+# 679220183
+# 3779928933
+# 3803692087
 # 1877231729
+# 845787994
 # 4207163833
 # 750342875
 # 1890049418
+# 1821261031
+# 736616270
 # 827923852
 # 2921741436
-# 679220183
-# 3779928933
-# 838887756
-# 3143935399
-# 1297066785
-# 736616270
 # 3351130653
 # 4252625240
 # 4252625242
@@ -4474,6 +4475,10 @@ blazer_fire
 blazer_npc1a_1shot
 blazer_npc1b_1shot
 blazer_npc1c_1shot
+bleckert_fire
+bleckert_npc1a_1shot
+bleckert_npc1b_1shot
+bleckert_npc1c_1shot
 boot_fire
 boot_npc1a_1shot
 boot_npc1b_1shot
@@ -5041,6 +5046,10 @@ packrat_fire
 packrat_npc1a_1shot
 packrat_npc1b_1shot
 packrat_npc1c_1shot
+perry_fire
+perry_npc1a_1shot
+perry_npc1b_1shot
+perry_npc1c_1shot
 pivot_fire
 pivot_npc1a_1shot
 pivot_npc1b_1shot
@@ -10781,6 +10790,43 @@ acoustic_flag
 suppressed
 
 ### VALUE NAMES (weapon_packrat.bnk)
+acoustic_flat
+acoustic_forest
+acoustic_indoors_huge
+acoustic_indoors_large
+acoustic_indoors_medium
+acoustic_indoors_small
+acoustic_outdoors_large
+acoustic_outdoors_medium
+acoustic_outdoors_small
+acoustic_tunnel_medium
+acoustic_tunnel_small
+none
+regular
+regular_b
+suppressed_a
+suppressed_b
+suppressed_c
+suppressed_d
+
+### EVENT NAMES (weapon_perry.bnk)
+perry_fire
+perry_npc1a_1shot
+perry_npc1b_1shot
+perry_npc1c_1shot
+wp_perry_reload_clip_slide_out
+wp_perry_reload_mag_in
+wp_perry_reload_mag_out
+wp_perry_reload_pull_bolt
+wp_perry_reload_push_bolt
+wp_perry_reload_push_button
+wp_perry_reload_tilt
+
+### VARIABLE NAMES (weapon_perry.bnk)
+acoustic_flag
+suppressed
+
+### VALUE NAMES (weapon_perry.bnk)
 acoustic_flat
 acoustic_forest
 acoustic_indoors_huge
